@@ -5,8 +5,8 @@ load_dotenv()
 
 class Config:
     GROQ_API_KEY:    str  = os.getenv("GROQ_API_KEY", "")
-    LLM_MODEL:       str  = os.getenv("LLM_MODEL",       "llama-3.3-70b-versatile")
-    LLM_MODEL_FAST:  str  = os.getenv("LLM_MODEL_FAST",  "llama-3.1-8b-instant")
+    LLM_MODEL:       str  = os.getenv("LLM_MODEL",       "openai/gpt-oss-120b")
+    LLM_MODEL_FAST:  str  = os.getenv("LLM_MODEL_FAST",  "openai/gpt-oss-20b")
     EMBEDDING_MODEL: str  = os.getenv("EMBEDDING_MODEL", "all-MiniLM-L6-v2")
     FAISS_INDEX_PATH:str  = os.getenv("FAISS_INDEX_PATH","data/faiss_index")
     POLICIES_DIR:    str  = os.getenv("POLICIES_DIR",    "data/policies")
